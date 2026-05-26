@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Quiz Creator</string>
+    <string name="title_activity_create_quiz">CreateQuizActivity</string>
+</resources>

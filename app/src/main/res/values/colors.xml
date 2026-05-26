@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#FFF6EE</color>
+    <color name="primary">#6E5CF0</color>
+    <color name="accent">#FFB088</color>
+    <color name="mint">#7FD8B0</color>
+    <color name="butter_yellow">#FFD980</color>
+
+    <color name="primary_container">#E8E4FF</color>
+    <color name="on_primary_container">#1A0070</color>
+    <color name="secondary_container">#C3EFAD</color>
+    <color name="tertiary_container">#FFD8C4</color>
+    <color name="surface">#FFF6EE</color>
+    <color name="surface_variant">#EDE8F5</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+
+    <color name="error">#B3261E</color>
+    <color name="error_container">#F9DEDC</color>
+    <color name="success">#386A20</color>
+
+</resources>
