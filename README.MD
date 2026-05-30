@@ -39,7 +39,7 @@ An Android mobile application built with Java allowing users to create, take, de
 
 ### Home
 
-<img src="docs/screenshots/home.webp" alt="Hero"  width="200" />
+<img src="docs/screenshots/home.webp" alt="Home"  width="200" />
 
 ### Quiz Details
 
